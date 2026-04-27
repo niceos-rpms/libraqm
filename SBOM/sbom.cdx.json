@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/HOST-Oman/libraqm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libraqm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libraqm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "24040655dd8cd78f9294923c8a7d699c88b2cc47b616cb386b22acf3f8789fc8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0cada50b0fe6ca4a31bd09f44e765ed0c7a1814e32d111ef3ac6e12258932a2c"
+        }
+      ],
+      "purl": "pkg:rpm/libraqm@0.10.1-1",
+      "type": "library",
+      "version": "0.10.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4d76a358358d67c5945684f2f10b3b08fb80e924371bf3ebf8b15cd2e321d05d"
+        }
+      ],
+      "name": "raqm-0.10.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/HOST-Oman/libraqm/releases/download/v0.10.1/raqm-0.10.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "raqm-0.10.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/HOST-Oman/libraqm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libraqm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libraqm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.10.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "24040655dd8cd78f9294923c8a7d699c88b2cc47b616cb386b22acf3f8789fc8"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0cada50b0fe6ca4a31bd09f44e765ed0c7a1814e32d111ef3ac6e12258932a2c"
+        }
+      ],
+      "purl": "pkg:rpm/libraqm@0.10.1-1",
+      "type": "library",
+      "version": "0.10.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

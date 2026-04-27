@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:host-oman:libraqm:*:*:*:*:*:*:*:*",
+      "reason": "github HOST-Oman/libraqm"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libraqm:libraqm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gtk-doc",
+      "meson",
+      "pkgconfig(freetype2)",
+      "pkgconfig(fribidi)",
+      "pkgconfig(harfbuzz)"
+    ],
+    "Requires": [
+      "libraqm(x86-64) = 0.10.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libraqm@0.10.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0cada50b0fe6ca4a31bd09f44e765ed0c7a1814e32d111ef3ac6e12258932a2c",
+  "metadata_format": 2,
+  "package_dir": "libraqm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libraqm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "raqm-0.10.1.tar.xz",
+        "gost12": "cc7557e4cafbe96197fe09b5d7083e646a90b78cc21ea766b40e3757dce6e081",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "raqm-0.10.1.tar.xz",
+        "remote_url": "https://github.com/HOST-Oman/libraqm/releases/download/v0.10.1/raqm-0.10.1.tar.xz",
+        "sha256": "4d76a358358d67c5945684f2f10b3b08fb80e924371bf3ebf8b15cd2e321d05d",
+        "size": 216576,
+        "token": "https://github.com/HOST-Oman/libraqm/releases/download/v0.10.1/raqm-0.10.1.tar.xz",
+        "wanted": "raqm-0.10.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.10.1-1",
+    "gost12": "ff2c26bb74b25965b7f67ee1df37afa98df110f730999146543f2c8e2d4d1dd7",
+    "license": "MIT",
+    "name_tag": "libraqm",
+    "preprocessed_sha256": "8bbd2f2e7e81b09f4d2397a537d3ca4b5e2e63244c322b93a4a4f3bff2156a55",
+    "release": "1",
+    "sha256": "24040655dd8cd78f9294923c8a7d699c88b2cc47b616cb386b22acf3f8789fc8",
+    "summary": "Complex text layout library",
+    "url": "https://github.com/HOST-Oman/libraqm",
+    "version": "0.10.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "HOST-Oman/libraqm"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

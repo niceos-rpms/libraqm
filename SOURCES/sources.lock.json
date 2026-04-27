@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "raqm-0.10.1.tar.xz",
+      "gost12": "cc7557e4cafbe96197fe09b5d7083e646a90b78cc21ea766b40e3757dce6e081",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "raqm-0.10.1.tar.xz",
+      "remote_url": "https://github.com/HOST-Oman/libraqm/releases/download/v0.10.1/raqm-0.10.1.tar.xz",
+      "sha256": "4d76a358358d67c5945684f2f10b3b08fb80e924371bf3ebf8b15cd2e321d05d",
+      "size": 216576,
+      "token": "https://github.com/HOST-Oman/libraqm/releases/download/v0.10.1/raqm-0.10.1.tar.xz",
+      "wanted": "raqm-0.10.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libraqm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.10.1-1",
+    "name": "libraqm",
+    "release": "1",
+    "version": "0.10.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libraqm.spec",
+    "gost12": "ff2c26bb74b25965b7f67ee1df37afa98df110f730999146543f2c8e2d4d1dd7",
+    "preprocessed_sha256": "8bbd2f2e7e81b09f4d2397a537d3ca4b5e2e63244c322b93a4a4f3bff2156a55",
+    "sha256": "24040655dd8cd78f9294923c8a7d699c88b2cc47b616cb386b22acf3f8789fc8"
+  }
+}
